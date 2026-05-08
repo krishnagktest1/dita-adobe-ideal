@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="d117aA" xml:lang="en">
+   <title>Getting Started</title>
+   <prolog>
+      <author>Gunjan Kabra</author>
+      <critdates>
+         <created date="Mar 09, 2021"/>
+      </critdates>
+      <metadata>
+         <prodinfo>
+            <prodname>Adobe Sign Services</prodname>
+         </prodinfo>
+      </metadata>
+   </prolog>
+   <conbody>
+      <p>This section explains the tasks to be performed to get started with the Adobe Sign Services.</p>
+   </conbody>
+</concept>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map xml:lang="en" rev="1.0">
+   <title>Registering for Conga Upgrade Program</title>
+   <topicref chunk="to-content" href="203495836.dita" xml:lang="en">
+      <topicref href="to_register_your_org_with_conga_upgrade_program_for_auto_upgrade.dita"
+                xml:lang="en">
+         <topicmeta>
+            <navtitle>To register your org with Conga Upgrade Program for auto-upgrade</navtitle>
+         </topicmeta>
+      </topicref>
+   </topicref>
+</map>

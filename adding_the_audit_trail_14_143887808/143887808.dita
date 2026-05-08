@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="d97aA" xml:lang="en">
+   <title>Adding the Audit Trail</title>
+   <prolog>
+      <author>Gunjan Kabra</author>
+      <critdates>
+         <created date="Mar 09, 2021"/>
+      </critdates>
+      <metadata>
+         <prodinfo>
+            <prodname>Adobe Sign Services</prodname>
+         </prodinfo>
+      </metadata>
+   </prolog>
+   <conbody>
+      <p>Audit Trail is a separate document that Adobe provides when generating the final signed document. Once the agreement is signed, a signed copy of the PDF is stored within our application. Conga Connector grabs the last generated document from Adobe. If the custom setting for the audit trail is enabled, then either the audit trail document will be generated last, or the final signed document will be generated last. In either case, only the last document is grabbed. </p>
+      <p>To add the audit trail document, you must</p>
+      <ol>
+         <li>Disable Audit Trail setting</li>
+         <li>Set up File Mapping for audit trail </li>
+         <li>Send for Signature</li>
+      </ol>
+   </conbody>
+</concept>

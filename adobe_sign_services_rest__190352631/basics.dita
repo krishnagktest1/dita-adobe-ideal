@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="id_AdobeSignServicesRESTAPIvSeptember22_Basics" xml:lang="en">
+   <title>Basics</title>
+   <conbody>
+      <p>The Adobe Sign Services API follows a microservice architecture that enables Adobe Sign into any part of an application and is built on the <xref href="https://jsonapi.org/" format="html" scope="external">
+            <u>JSON API</u>
+         </xref> specification, follows predictable <xref href="https://en.wikipedia.org/wiki/Representational_state_transfer"
+               format="html"
+               scope="external">
+            <u>REST</u>
+         </xref> URLs, and supports <xref href="https://en.wikipedia.org/wiki/Cross-origin_resource_sharing"
+               format="html"
+               scope="external">
+            <u>cross-origin resource sharing</u>
+         </xref>.</p>
+   </conbody>
+</concept>

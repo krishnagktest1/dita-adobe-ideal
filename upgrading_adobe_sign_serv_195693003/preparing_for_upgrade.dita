@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="id_UpgradingAdobeSignServicesvSeptember22_PreparingforUpgrade"
+         xml:lang="en">
+   <title>Preparing for Upgrade</title>
+   <conbody>
+      <ul>
+         <li>You go through<i/>
+            <xref href="https://documentation.conga.com/display/ESIGNSFFBR/Adobe+Sign+Services+Features+by+Release"
+                  format="html"
+                  scope="external">
+               <u>Adobe Sign Services Features by Release</u>
+            </xref> to know about the new features, enhancements, and deprecated features in Adobe Sign Services since your existing release. After you upgrade Adobe Sign Services to September '22, you cannot roll back to any previous release.</li>
+         <li>You have <xref href="https://documentation.conga.com/display/ESIGNSPR21/Spring+%2721+Release+Notes"
+                  format="html"
+                  scope="external">
+               <u>supported platforms and system requirements</u>
+            </xref>. </li>
+         <li>You have access to the <b>Install Center</b> on the <xref href="https://community.conga.com/" format="html" scope="external">
+               <u>Community Portal</u>
+            </xref>.</li>
+         <li>You have administrator privileges to your Salesforce org</li>
+      </ul>
+      <p>You need not back up your configurations. All configurations you performed since you installed your existing release will remain intact after the upgrade.</p>
+   </conbody>
+</concept>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map xml:lang="en" rev="1.0">
+   <title>Configuring Adobe Sign Admin Settings</title>
+   <topicref chunk="to-content" href="161156677.dita" xml:lang="en">
+      <topicref href="to_configure_the_adobe_sign_admin_settings.dita" xml:lang="en">
+         <topicmeta>
+            <navtitle>To configure the Adobe Sign Admin Settings</navtitle>
+         </topicmeta>
+      </topicref>
+      <topicref href="to_add_ip_ranges.dita" xml:lang="en">
+         <topicmeta>
+            <navtitle>To add IP ranges</navtitle>
+         </topicmeta>
+      </topicref>
+   </topicref>
+</map>

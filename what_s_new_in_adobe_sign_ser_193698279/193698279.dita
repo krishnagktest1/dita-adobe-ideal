@@ -1,0 +1,379 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="d85aA" xml:lang="en">
+   <title>What's New in Adobe Sign Services Documentation</title>
+   <prolog>
+      <author>Joseph Quick</author>
+      <critdates>
+         <created date="Aug 09, 2022"/>
+      </critdates>
+      <metadata>
+         <prodinfo>
+            <prodname>Adobe Sign Services</prodname>
+         </prodinfo>
+      </metadata>
+   </prolog>
+   <conbody>
+      <p>The following section lists changes in the documentation to support each release. </p>
+      <p>September '22</p>
+      <p>
+         <table>
+            <tgroup cols="4">
+               <colspec colname="col1"/>
+               <colspec colname="col2"/>
+               <colspec colname="col3"/>
+               <colspec colname="col4"/>
+               <thead>
+                  <row>
+                     <entry>
+                        <p>Document</p>
+                     </entry>
+                     <entry>
+                        <p>Publication Date</p>
+                     </entry>
+                     <entry>
+                        <p>Topic</p>
+                     </entry>
+                     <entry>
+                        <p>Description</p>
+                     </entry>
+                  </row>
+               </thead>
+               <tbody>
+                  <row>
+                     <entry>
+                        <p>September '22</p>
+                     </entry>
+                     <entry>
+                        <p>09 Aug 2022 </p>
+                     </entry>
+                     <entry>
+                        <p>
+                           <xref href="https://documentation.conga.com/esign/september-22/managing-adobe-sign-actions-190353539.html"
+                                 format="html"
+                                 scope="external">
+                              <u>Managing Adobe Sign Actions</u>
+                           </xref>
+                        </p>
+                     </entry>
+                     <entry>
+                        <p>Updated existing topic per latest release. </p>
+                     </entry>
+                  </row>
+               </tbody>
+            </tgroup>
+         </table>
+      </p>
+      <p>December '21</p>
+      <p>
+         <table>
+            <tgroup cols="4">
+               <colspec colname="col1"/>
+               <colspec colname="col2"/>
+               <colspec colname="col3"/>
+               <colspec colname="col4"/>
+               <thead>
+                  <row>
+                     <entry>
+                        <p>Document</p>
+                     </entry>
+                     <entry>
+                        <p>Publication Date</p>
+                     </entry>
+                     <entry>
+                        <p>Topic</p>
+                     </entry>
+                     <entry>
+                        <p>Description</p>
+                     </entry>
+                  </row>
+               </thead>
+               <tbody>
+                  <row>
+                     <entry>
+                        <p>December '21</p>
+                     </entry>
+                     <entry>
+                        <p>03 Nov 2021 </p>
+                     </entry>
+                     <entry>
+                        <p>
+                           <xref href="https://documentation.conga.com/esign/december-21/configuring-don-t-copy-opportunity-setting-163938942.html"
+                                 format="html"
+                                 scope="external">
+                              <u>Configuring Don't Copy Opportunity Setting</u>
+                           </xref>
+                        </p>
+                     </entry>
+                     <entry>
+                        <p>New Topic.</p>
+                     </entry>
+                  </row>
+               </tbody>
+            </tgroup>
+         </table>
+      </p>
+      <p>Summer '21</p>
+      <p>
+         <table>
+            <tgroup cols="4">
+               <colspec colname="col1"/>
+               <colspec colname="col2"/>
+               <colspec colname="col3"/>
+               <colspec colname="col4"/>
+               <thead>
+                  <row>
+                     <entry>
+                        <p>Document</p>
+                     </entry>
+                     <entry>
+                        <p>Publication Date</p>
+                     </entry>
+                     <entry>
+                        <p>Topic</p>
+                     </entry>
+                     <entry>
+                        <p>Description</p>
+                     </entry>
+                  </row>
+               </thead>
+               <tbody>
+                  <row>
+                     <entry morerows="1">
+                        <p>Summer '21</p>
+                     </entry>
+                     <entry>
+                        <p>24 Sep 2021 </p>
+                     </entry>
+                     <entry>
+                        <p>
+                           <xref href="https://documentation.conga.com/display/ESIGN/.Configuring+Adobe+Sign+Admin+Settings+vSummer-21"
+                                 format="html"
+                                 scope="external">
+                              <u>Configuring Adobe Sign Admin Settings</u>
+                           </xref>
+                        </p>
+                     </entry>
+                     <entry>
+                        <p>Modified topic. Updated topic to make corrections.  </p>
+                     </entry>
+                  </row>
+                  <row>
+                     <entry>
+                        <p>29 Jun 2021 </p>
+                     </entry>
+                     <entry>
+                        <p>
+                           <xref href="https://documentation.conga.com/esign/latest/upgrading-adobe-sign-services-143887901.html"
+                                 format="html"
+                                 scope="external">
+                              <u>Upgrading Adobe Sign Services</u>
+                           </xref>
+                        </p>
+                     </entry>
+                     <entry>
+                        <p>Modified topic. Updated the topic as per the latest release.</p>
+                     </entry>
+                  </row>
+               </tbody>
+            </tgroup>
+         </table>
+      </p>
+      <p>Spring '21</p>
+      <p>
+         <table>
+            <tgroup cols="3">
+               <colspec colname="col1"/>
+               <colspec colname="col2"/>
+               <colspec colname="col3"/>
+               <thead>
+                  <row>
+                     <entry>
+                        <p>Document</p>
+                     </entry>
+                     <entry>
+                        <p>Topic</p>
+                     </entry>
+                     <entry>
+                        <p>Description</p>
+                     </entry>
+                  </row>
+               </thead>
+               <tbody>
+                  <row>
+                     <entry morerows="6">
+                        <p>Spring '21</p>
+                     </entry>
+                     <entry>
+                        <p>
+                           <xref href="https://documentation.conga.com/esign/summer-21/configuring-conga-adobe-custom-settings-143904541.html"
+                                 format="html"
+                                 scope="external">
+                              <u>Configuring Conga-Adobe Settings</u>
+                           </xref>
+                        </p>
+                     </entry>
+                     <entry>
+                        <p>New topic.</p>
+                     </entry>
+                  </row>
+                  <row>
+                     <entry>
+                        <p>
+                           <xref href="https://documentation.conga.com/display/ESIGN/.Configuring+Document+Storage+Type+vSummer-21"
+                                 format="html"
+                                 scope="external">
+                              <u>Configuring Document Storage Type</u>
+                           </xref>
+                        </p>
+                     </entry>
+                     <entry>
+                        <p>New topic.</p>
+                     </entry>
+                  </row>
+                  <row>
+                     <entry>
+                        <p>
+                           <xref href="https://documentation.conga.com/display/ESIGN/.Upgrading+Adobe+Sign+Services+vSummer-21"
+                                 format="html"
+                                 scope="external">
+                              <u>Upgrading Adobe Sign Services</u>
+                           </xref>
+                        </p>
+                     </entry>
+                     <entry>
+                        <p>Modified topic. Updated Conga CLM EchoSign Integration package name to Conga CLM Adobe Sign Integration for Spring '21.</p>
+                     </entry>
+                  </row>
+                  <row>
+                     <entry>
+                        <p>
+                           <xref href="https://documentation.conga.com/display/ESIGN/.Selecting+Attachments+and+Templates+vSpring-21"
+                                 format="html"
+                                 scope="external">
+                              <u>Selecting Attachments and Templates</u>
+                           </xref>
+                        </p>
+                     </entry>
+                     <entry>
+                        <p>Modified topic. Added note about Enable File comply system property.</p>
+                     </entry>
+                  </row>
+                  <row>
+                     <entry>
+                        <p>
+                           <xref href="https://documentation.conga.com/display/ESIGN/.System+Properties+vSpring-21"
+                                 format="html"
+                                 scope="external">
+                              <u>System Properties</u>
+                           </xref>
+                        </p>
+                     </entry>
+                     <entry>
+                        <p>Modified topic. Added Enable Template Filtering property. </p>
+                     </entry>
+                  </row>
+                  <row>
+                     <entry>
+                        <p>
+                           <xref href="https://documentation.conga.com/display/ESIGN/.Selecting+Attachments+and+Templates+vSpring-21"
+                                 format="html"
+                                 scope="external">
+                              <u>Selecting Attachments and Templates</u>
+                           </xref>
+                        </p>
+                     </entry>
+                     <entry>
+                        <p>Modified topic. Interface behavior has changed. </p>
+                     </entry>
+                  </row>
+                  <row>
+                     <entry>
+                        <p>
+                           <xref href="https://documentation.conga.com/display/ESIGN/.Selecting+Attachments+and+Templates+vSpring-21"
+                                 format="html"
+                                 scope="external">
+                              <u>Selecting Attachments and Templates</u>
+                           </xref>
+                        </p>
+                     </entry>
+                     <entry>
+                        <p>Modified topic. Updated description and screenshot.</p>
+                     </entry>
+                  </row>
+               </tbody>
+            </tgroup>
+         </table>
+      </p>
+      <p>Winter '20</p>
+      <p>
+         <table>
+            <tgroup cols="3">
+               <colspec colname="col1"/>
+               <colspec colname="col2"/>
+               <colspec colname="col3"/>
+               <thead>
+                  <row>
+                     <entry>
+                        <p>Document</p>
+                     </entry>
+                     <entry>
+                        <p>Topic</p>
+                     </entry>
+                     <entry>
+                        <p>Description</p>
+                     </entry>
+                  </row>
+               </thead>
+               <tbody>
+                  <row>
+                     <entry morerows="2">
+                        <p>Winter 2020</p>
+                     </entry>
+                     <entry>
+                        <p>
+                           <xref href="https://documentation.conga.com/display/ESIGN/.Selecting+Attachments+and+Templates+vSpring-21"
+                                 format="html"
+                                 scope="external">
+                              <u>Selecting Attachments and Templates </u>
+                           </xref>
+                        </p>
+                     </entry>
+                     <entry>
+                        <p>Modified topic. Updated screenshots. </p>
+                     </entry>
+                  </row>
+                  <row>
+                     <entry>
+                        <p>
+                           <xref href="https://documentation.conga.com/display/ESIGN/Customizing+Action+Button"
+                                 format="html"
+                                 scope="external">
+                              <u>Customizing Action Button</u>
+                           </xref>
+                        </p>
+                     </entry>
+                     <entry>
+                        <p>New topic.</p>
+                     </entry>
+                  </row>
+                  <row>
+                     <entry>
+                        <p>
+                           <xref href="https://documentation.conga.com/display/ESIGN/.Upgrading+Adobe+Sign+Services+vSummer-21"
+                                 format="html"
+                                 scope="external">
+                              <u>Upgrading Adobe Sign Services</u>
+                           </xref>
+                        </p>
+                     </entry>
+                     <entry>
+                        <p>Modified topic. Updated as per the latest release. </p>
+                     </entry>
+                  </row>
+               </tbody>
+            </tgroup>
+         </table>
+      </p>
+   </conbody>
+</concept>

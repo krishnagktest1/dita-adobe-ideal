@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map xml:lang="en" rev="1.0">
+   <title>Adding Attachments</title>
+   <topicref chunk="to-content" href="143887818.dita" xml:lang="en">
+      <topicref href="to_attach_a_document_manually.dita" xml:lang="en">
+         <topicmeta>
+            <navtitle>To attach a document manually</navtitle>
+         </topicmeta>
+      </topicref>
+   </topicref>
+</map>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="d105aA" xml:lang="en">
+   <title>Basic Customization</title>
+   <prolog>
+      <author>Gunjan Kabra</author>
+      <critdates>
+         <created date="Mar 09, 2021"/>
+      </critdates>
+      <metadata>
+         <prodinfo>
+            <prodname>Adobe Sign Services</prodname>
+         </prodinfo>
+      </metadata>
+   </prolog>
+   <conbody>
+      <p>You can customize your page layouts as per your business requirements. For ease of access, you can add buttons, fields, and related list to your page layouts. Send for Signature button and Notes &amp; Attachments related list are two of the important customizations. </p>
+   </conbody>
+</concept>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="id_AdobeSignServicesRESTAPIvSeptember22_Caching" xml:lang="en">
+   <title>Caching</title>
+   <conbody>
+      <p>Server side caching is used and can be configured per request using the cacheStrategy query parameter.</p>
+   </conbody>
+</concept>

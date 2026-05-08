@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="d53aA" xml:lang="en">
+   <title>Features by Release</title>
+   <prolog>
+      <author>Joseph Quick</author>
+      <critdates>
+         <created date="Nov 22, 2021"/>
+      </critdates>
+      <metadata>
+         <prodinfo>
+            <prodname>Adobe Sign Services</prodname>
+         </prodinfo>
+      </metadata>
+   </prolog>
+   <conbody>
+      <p>This document contains an overview of features introduced in each major release of Adobe Sign Services. For more information, see <xref href="https://documentation.conga.com/features-by-release/adobe-sign-services-features-by-release-165937435.html"
+               format="html"
+               scope="external">
+            <u>Adobe Sign Services Features by Release.</u>
+         </xref>
+      </p>
+   </conbody>
+</concept>

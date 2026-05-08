@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="id_ConfiguringDontCopyOpportunitySettingvDecember21_ToconfiguretheCustomSettingforProfileUser"
+      xml:lang="en">
+   <title>To configure the Custom Setting for Profile/User</title>
+   <taskbody>
+      <steps>
+         <step>
+            <cmd>Go to <menucascade>
+                  <uicontrol>Setup </uicontrol>
+                  <uicontrol> Build </uicontrol>
+                  <uicontrol> Develop </uicontrol>
+                  <uicontrol> Custom Settings</uicontrol>
+               </menucascade> and click Manage next to Conga-Adobe Settings. </cmd>
+         </step>
+         <step>
+            <cmd>Under the related list section, click <uicontrol>New</uicontrol>. </cmd>
+         </step>
+         <step>
+            <cmd>Set the <uicontrol>Location</uicontrol> field to Profile and select your desired profile, or User and select the desired User. </cmd>
+         </step>
+         <step>
+            <cmd>Select the <uicontrol>Don't Copy Opportunity</uicontrol> to disallow your desired User/profile from copying the Agreement record to the Opportunity.</cmd>
+         </step>
+         <step>
+            <cmd>Click <uicontrol>Save</uicontrol>. </cmd>
+         </step>
+      </steps>
+      <postreq>
+         <p>
+            <fig>
+               <image height="250"
+                      placement="break"
+                      width="638"
+                      href="../attachments/163938942/163938938.png"/>
+            </fig>
+         </p>
+      </postreq>
+   </taskbody>
+</task>

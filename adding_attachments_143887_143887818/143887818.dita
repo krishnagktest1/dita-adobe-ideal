@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="d93aA" xml:lang="en">
+   <title>Adding Attachments</title>
+   <prolog>
+      <author>Gunjan Kabra</author>
+      <critdates>
+         <created date="Mar 09, 2021"/>
+      </critdates>
+      <metadata>
+         <prodinfo>
+            <prodname>Adobe Sign Services</prodname>
+         </prodinfo>
+      </metadata>
+   </prolog>
+   <conbody>
+      <p>In order to send a document for eSignature, you first need to have a document attached to the record. When you send the documents for eSignature, you can add the document to be sent for eSignature manually or auto attach it with an agreement. You can manually attach a document using the Salesforce attachment process, or you can use Document Generation. </p>
+      <p>You can add an attachment in one of the following ways.</p>
+      <ul>
+         <li>Manually attach one or more documentsYou can manually attach the document using the Salesforce attachment process.</li>
+         <li>Attach a document using Document Generation<p>You can use templates to generate a document using Salesforce field values. You can use this feature only if your system admin has configured Add Attachments Enabled.</p>
+         </li>
+      </ul>
+   </conbody>
+</concept>

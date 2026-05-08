@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map xml:lang="en" rev="1.0">
+   <title>Creating Agreement Templates</title>
+   <topicref chunk="to-content" href="143887894.dita" xml:lang="en">
+      <topicref href="to_create_an_agreement_template.dita" xml:lang="en">
+         <topicmeta>
+            <navtitle>To create an agreement template</navtitle>
+         </topicmeta>
+      </topicref>
+   </topicref>
+</map>

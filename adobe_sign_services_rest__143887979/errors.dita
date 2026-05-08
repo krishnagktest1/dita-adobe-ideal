@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="id_AdobeSignServicesRESTAPIvSpring21_Errors" xml:lang="en">
+   <title>Errors</title>
+   <conbody>
+      <p>Any request that returns an error follows a standard format. The Adobe Sign Services API will return an array of errors that contains objects containing the status, title, and data with the error details.</p>
+      <p>
+         <table>
+            <tgroup cols="2">
+               <colspec colname="col1"/>
+               <colspec colname="col2"/>
+               <thead>
+                  <row>
+                     <entry>
+                        <p>
+                           <b>Code</b>
+                        </p>
+                     </entry>
+                     <entry>
+                        <p>
+                           <b>Response</b>
+                        </p>
+                     </entry>
+                  </row>
+               </thead>
+               <tbody>
+                  <row>
+                     <entry>
+                        <p>200</p>
+                     </entry>
+                     <entry>
+                        <p>Success</p>
+                     </entry>
+                  </row>
+                  <row>
+                     <entry>
+                        <p>400</p>
+                     </entry>
+                     <entry>
+                        <p>Invalid JSON</p>
+                     </entry>
+                  </row>
+                  <row>
+                     <entry>
+                        <p>500</p>
+                     </entry>
+                     <entry>
+                        <p>Something went wrong on our end</p>
+                     </entry>
+                  </row>
+               </tbody>
+            </tgroup>
+         </table>
+      </p>
+      <p>openapi: 3.0.0
+info:
+  title: 
+  contact: {}
+  version: '1.0'
+
+paths:
+  '/agreements/:agreementId/sendForESignature':
+    post:
+      tags:
+        - Adobe Sign Rest API
+      summary: sendForESignature
+      description: Send document for eSignature
+      operationId: sendForESignature
+      parameters: []
+      requestBody:
+        description: ''
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Request'
+            example:
+              Recipients:
+                - ContactId: 0032f00000Qg16AAAR
+                  OrderNumber: 1
+                  RecipientType: Contact
+                  RecipientRole: Signer
+              FileIds:
+                - 0692f000001HdOPAA0
+              TemplateId: a1p2f0000009wHIAAY
+        required: true
+      responses:
+        '200':
+          description: 'OK'
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Response'
+              example:
+                title: success
+                status: 200
+                data: true
+      deprecated: false
+components:
+  schemas:
+    Request:
+      title: Request
+      required:
+        - Recipients
+        - FileIds
+        - TemplateId
+      type: object
+      properties:
+        Recipients:
+          type: array
+          items:
+            $ref: '#/components/schemas/Recipient'
+          description: ''
+        FileIds:
+          type: array
+          items:
+            type: string
+          description: ''
+        TemplateId:
+          type: string
+      
+    Recipient:
+      title: Recipient
+      required:
+        - OrderNumber
+        - RecipientType
+        - RecipientRole
+      type: object
+      properties:
+        ContactId:
+          type: string
+        UserId:
+          type: string
+        GroupId:
+          type: string
+        LeadId:
+          type: string
+        EmailAddress:
+          type: string
+        OrderNumber:
+          type: integer
+          format: int32
+        RecipientType:
+          type: string
+        RecipientRole:
+          type: string
+        RecipientMessage:
+          type: string
+      
+    Response:
+      title: Response
+      required:
+        - title
+        - status
+        - data
+      type: object
+      properties:
+        title:
+          type: string
+        status:
+          type: integer
+          format: int32
+        data:
+          type: boolean
+      
+  securitySchemes:
+    oauth2:
+      type: oauth2
+      flows:
+        implicit:
+          authorizationUrl: 'https://test.salesforce.com/services/oauth2/authorize'
+          scopes: {}
+security:
+  - oauth2: []</p>
+   </conbody>
+</concept>

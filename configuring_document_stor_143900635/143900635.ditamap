@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map xml:lang="en" rev="1.0">
+   <title>Configuring Document Storage Type</title>
+   <topicref chunk="to-content" href="143900635.dita" xml:lang="en">
+      <topicref href="to_configure_agreement_document_storage_type.dita" xml:lang="en">
+         <topicmeta>
+            <navtitle>To configure agreement document storage type</navtitle>
+         </topicmeta>
+      </topicref>
+      <topicref href="agreement_document_storage_type_and_enable_file.dita"
+                xml:lang="en">
+         <topicmeta>
+            <navtitle>Agreement Document Storage Type and Enable File</navtitle>
+         </topicmeta>
+      </topicref>
+   </topicref>
+</map>

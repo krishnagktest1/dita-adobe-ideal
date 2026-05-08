@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="AddingAttachmentsToattachadocumentmanually" xml:lang="en">
+   <title>To attach a document manually</title>
+   <taskbody>
+      <steps>
+         <step>
+            <cmd>Select the agreement that you want to attach the document.</cmd>
+         </step>
+         <step>
+            <cmd>Under the <uicontrol>Notes &amp; Attachments</uicontrol> related list, click <uicontrol>Attach File</uicontrol>.</cmd>
+         </step>
+         <step>
+            <cmd>Click <uicontrol>Choose File</uicontrol> and select the agreement that you want to upload.</cmd>
+            <info>
+               <note type="note">
+                  <p>
+                     <uicontrol>Note</uicontrol>
+                  </p>
+                  <p>Ensure that you do not upload a file of size over 12 MB. You can attach a file larger than 12 MB, but it will not be included in the envelope being sent for eSignature.</p>
+               </note>
+            </info>
+         </step>
+         <step>
+            <cmd>Click <uicontrol>Attach File</uicontrol>.</cmd>
+         </step>
+         <step>
+            <cmd>Click <uicontrol>Done</uicontrol>.</cmd>
+         </step>
+      </steps>
+      <postreq>
+         <note type="note">
+            <p>You can also attach the documents manually through <uicontrol>Files</uicontrol> related list. The uploaded documents are displayed in both <uicontrol>Files</uicontrol> and <uicontrol>Notes &amp; Attachments</uicontrol> related list. </p>
+         </note>
+      </postreq>
+   </taskbody>
+</task>

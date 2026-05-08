@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="d33aA" xml:lang="en">
+   <title>Adobe Sign Services</title>
+   <prolog>
+      <author>Joseph Quick</author>
+      <critdates>
+         <created date="Jul 30, 2021"/>
+      </critdates>
+      <metadata>
+         <prodinfo>
+            <prodname>Adobe Sign Services</prodname>
+         </prodinfo>
+      </metadata>
+   </prolog>
+   <conbody>
+      <p>Automate and simplify the eSignature process, and send any type of document related to Conga quotes or contracts for eSignature using the Cloud-based Adobe Sign services.</p>
+   </conbody>
+</concept>

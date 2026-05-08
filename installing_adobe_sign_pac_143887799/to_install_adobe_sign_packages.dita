@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="InstallingAdobeSignPackagesToinstallAdobeSignpackages"
+      xml:lang="en">
+   <title>To install Adobe Sign packages</title>
+   <taskbody>
+      <steps>
+         <step>
+            <cmd>Go to <xref href="http://appexchange.salesforce.com"
+                     format="html"
+                     scope="external">
+                  <u>appexchange.salesforce.com</u>
+               </xref>.</cmd>
+         </step>
+         <step>
+            <cmd>Navigate to Adobe Sign and click <uicontrol>Get It Now.</uicontrol>
+            </cmd>
+         </step>
+         <step>
+            <cmd>Click the environment where you want to install the package and follow the instructions on the page.</cmd>
+         </step>
+         <step>
+            <cmd>Verify the package installation details and click <uicontrol>Continue.</uicontrol>
+            </cmd>
+         </step>
+         <step>
+            <cmd>Review the package API access and click <uicontrol>Next.</uicontrol>
+            </cmd>
+            <info>
+               <note type="note">
+                  <p>Ensure you have checked the I have read and agree to the terms and conditions checkbox.</p>
+               </note>
+            </info>
+         </step>
+         <step>
+            <cmd>Select the profile for which you want to install the package. You are recommended to select <uicontrol>Install for All Users</uicontrol>.</cmd>
+         </step>
+         <step>
+            <cmd>If you want to Install for Specific Profiles, you must define the access level for all profiles. Select from one of the following options.</cmd>
+            <info>
+               <ul>
+                  <li>
+                     <p>No Access - This is the default setting. Apply this access level to disable all object permissions.</p>
+                  </li>
+                  <li>
+                     <p>Full Access - Apply this access level to assign users permissions to Read, Create, Edit, Delete, View All, and Modify All for all objects.</p>
+                  </li>
+               </ul>
+            </info>
+         </step>
+         <step>
+            <cmd>Click <uicontrol>Set</uicontrol>.</cmd>
+         </step>
+         <step>
+            <cmd>Click <uicontrol>Install.</uicontrol>
+            </cmd>
+         </step>
+      </steps>
+      <postreq>
+         <note type="note">
+            <p>During installation, if you see an “Approve Third-Party Access” prompt, please select the <uicontrol>Yes, grant access to these third-party web sites</uicontrol> check box and click <uicontrol>Continue</uicontrol>.</p>
+         </note>
+      </postreq>
+   </taskbody>
+</task>

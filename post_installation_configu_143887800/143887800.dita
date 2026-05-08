@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="d126aA" xml:lang="en">
+   <title>Post-Installation Configuration</title>
+   <prolog>
+      <author>Gunjan Kabra</author>
+      <critdates>
+         <created date="Mar 09, 2021"/>
+      </critdates>
+      <metadata>
+         <prodinfo>
+            <prodname>Adobe Sign Services</prodname>
+         </prodinfo>
+      </metadata>
+   </prolog>
+   <conbody>
+      <p>After installing the Adobe Sign packages, you must configure the following Adobe Sign Admin Settings.</p>
+   </conbody>
+   <related-links>
+      <linklist>
+            <link href="../configuring_adobe_sign_ad_161156677/161156677.dita"/>
+            <link href="../basic_customization_14388_143887802/143887802.dita"/>
+            <link href="../configuring_don_t_copy_oppor_163938942/163938942.dita"/>
+            <link href="../system_properties_vspring_143887888/143887888.dita"/>
+            <link href="../configuring_document_stor_143900635/143900635.dita"/>
+            <link href="../customizing_action_button_208510837/208510837.dita"/>
+            <link href="../running_the_migration_scr_143887804/143887804.dita"/>
+      </linklist>
+   </related-links>
+</concept>

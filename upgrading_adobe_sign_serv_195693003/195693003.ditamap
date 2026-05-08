@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map xml:lang="en" rev="1.0">
+   <title>Upgrading Adobe Sign Services</title>
+   <topicref chunk="to-content" href="195693003.dita" xml:lang="en">
+      <topicref href="preparing_for_upgrade.dita" xml:lang="en">
+         <topicmeta>
+            <navtitle>Preparing for Upgrade</navtitle>
+         </topicmeta>
+      </topicref>
+      <topicref href="upgrading_to_adobe_sign_services_september__22.dita"
+                xml:lang="en">
+         <topicmeta>
+            <navtitle>Upgrading to Adobe Sign Services September '22</navtitle>
+         </topicmeta>
+      </topicref>
+      <topicref href="upgrading_adobe_sign_services_from_may__22_to_september__22.dita"
+                xml:lang="en">
+         <topicmeta>
+            <navtitle>Upgrading Adobe Sign Services from May '22 to September '22</navtitle>
+         </topicmeta>
+      </topicref>
+   </topicref>
+</map>

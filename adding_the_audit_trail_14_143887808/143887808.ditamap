@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map xml:lang="en" rev="1.0">
+   <title>Adding the Audit Trail</title>
+   <topicref chunk="to-content" href="143887808.dita" xml:lang="en">
+      <topicref href="to_disable_audit_trail_setting.dita" xml:lang="en">
+         <topicmeta>
+            <navtitle>To disable audit trail setting</navtitle>
+         </topicmeta>
+      </topicref>
+      <topicref href="to_set_up_file_mapping_for_audit_trail.dita" xml:lang="en">
+         <topicmeta>
+            <navtitle>To set up file mapping for audit trail</navtitle>
+         </topicmeta>
+      </topicref>
+   </topicref>
+</map>

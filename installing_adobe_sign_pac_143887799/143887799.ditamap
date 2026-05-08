@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map xml:lang="en" rev="1.0">
+   <title>Installing Adobe Sign Packages</title>
+   <topicref chunk="to-content" href="143887799.dita" xml:lang="en">
+      <topicref href="to_install_adobe_sign_packages.dita" xml:lang="en">
+         <topicmeta>
+            <navtitle>To install Adobe Sign packages</navtitle>
+         </topicmeta>
+      </topicref>
+      <topicref href="to_install_conga_echosign_integration_packages.dita"
+                xml:lang="en">
+         <topicmeta>
+            <navtitle>To install Conga EchoSign Integration packages</navtitle>
+         </topicmeta>
+      </topicref>
+   </topicref>
+</map>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="id_ConfiguringDontCopyOpportunitySettingvDecember21_ToconfiguretheAdminSetting"
+      xml:lang="en">
+   <title>To configure the Admin Setting</title>
+   <taskbody>
+      <steps>
+         <step>
+            <cmd>Go to <menucascade>
+                  <uicontrol>App Launcher </uicontrol>
+                  <uicontrol> Admin</uicontrol>
+               </menucascade>.</cmd>
+         </step>
+         <step>
+            <cmd>Click <uicontrol>New.</uicontrol>
+            </cmd>
+         </step>
+         <step>
+            <cmd>In the <uicontrol>Name </uicontrol>field, input APTS_DoNotCopyOpportunityToAdobeAgreement.</cmd>
+         </step>
+         <step>
+            <cmd>Set the <uicontrol>Value</uicontrol> to "true". </cmd>
+         </step>
+         <step>
+            <cmd>Click <uicontrol>Save</uicontrol>.</cmd>
+         </step>
+      </steps>
+      <postreq>
+         <p>
+            <fig>
+               <image height="195"
+                      placement="break"
+                      width="1159"
+                      href="../attachments/163938942/163940374.png"/>
+            </fig>
+         </p>
+         <p>Conga-Adobe Custom Settings contains a <uicontrol>Don't Copy Opportunity</uicontrol> flag that allows you to prevent the Opportunity field from being copied to the Adobe Agreement object. This can be set as a default for the organization, or for individual Profile and User levels. </p>
+      </postreq>
+   </taskbody>
+</task>

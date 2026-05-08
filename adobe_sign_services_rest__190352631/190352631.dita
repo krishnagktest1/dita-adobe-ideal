@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="d25aA" xml:lang="en">
+   <title>Adobe Sign Services REST API</title>
+   <prolog>
+      <author>Joseph Quick</author>
+      <critdates>
+         <created date="Sep 21, 2022"/>
+      </critdates>
+      <metadata>
+         <prodinfo>
+            <prodname>Adobe Sign Services</prodname>
+         </prodinfo>
+      </metadata>
+   </prolog>
+   <conbody/>
+</concept>

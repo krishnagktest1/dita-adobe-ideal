@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="id_AdobeSignServicesRESTAPIvSpring21_ContentType" xml:lang="en">
+   <title>Content Type</title>
+   <conbody>
+      <p>Requests made to the API must be encoded as <b>JSON</b> and contain the header</p>
+      <p>
+         <table>
+            <tgroup cols="1">
+               <colspec colname="col1"/>
+               <tbody>
+                  <row>
+                     <entry>
+                        <p>
+                           <codeph>Content-Type: application/json</codeph>
+                        </p>
+                     </entry>
+                  </row>
+               </tbody>
+            </tgroup>
+         </table>
+      </p>
+   </conbody>
+</concept>

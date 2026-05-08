@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map xml:lang="en" rev="1.0">
+   <title>Adobe Sign Services for Users Map</title>
+   <topicref href="adobe_sign_services_for_u_154938243/154938243.dita"
+             format="dita"
+             xml:lang="en">
+      <topicmeta>
+         <navtitle>Adobe Sign Services for Users</navtitle>
+      </topicmeta>
+      <mapref href="getting-started_143887814_143887814/143887814.ditamap"
+              format="ditamap"
+              xml:lang="en">
+         <topicmeta>
+            <navtitle>Getting Started</navtitle>
+         </topicmeta>
+      </mapref>
+      <topicref href="adobe_sign_integration_li_143887816/143887816.dita"
+                format="dita"
+                xml:lang="en">
+         <topicmeta>
+            <navtitle>Adobe Sign Integration Life cycle</navtitle>
+         </topicmeta>
+      </topicref>
+      <mapref href="143887817.ditamap" format="ditamap" xml:lang="en">
+         <topicmeta>
+            <navtitle>Sending for eSignature Map</navtitle>
+         </topicmeta>
+      </mapref>
+   </topicref>
+</map>

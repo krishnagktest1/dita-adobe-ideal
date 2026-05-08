@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="d109aA" xml:lang="en">
+   <title>Configuring Mappings</title>
+   <prolog>
+      <author>Gunjan Kabra</author>
+      <critdates>
+         <created date="Mar 09, 2021"/>
+      </critdates>
+      <metadata>
+         <prodinfo>
+            <prodname>Adobe Sign Services</prodname>
+         </prodinfo>
+      </metadata>
+   </prolog>
+   <conbody>
+      <p>Adobe Sign enables you to map data back and forth between the agreement and the Salesforce org. For detailed information on Mappings, refer to.</p>
+      <p>
+         <table>
+            <tgroup cols="2">
+               <colspec colname="col1"/>
+               <colspec colname="col2"/>
+               <thead>
+                  <row>
+                     <entry>
+                        <p>Mapping</p>
+                     </entry>
+                     <entry>
+                        <p>Link</p>
+                     </entry>
+                  </row>
+               </thead>
+               <tbody>
+                  <row>
+                     <entry>
+                        <p>Merge Mappings</p>
+                     </entry>
+                     <entry>
+                        <p>
+                           <xref href="https://helpx.adobe.com/content/dam/help/en/sign/Adobe_Sign_Best_Practices_SFDC.PDF"
+                                 format="html"
+                                 scope="external">
+                              <u>https://helpx.adobe.com/content/dam/help/en/sign/Adobe_Sign_Best_Practices_SFDC.PDF</u>
+                           </xref>
+                        </p>
+                     </entry>
+                  </row>
+                  <row>
+                     <entry>
+                        <p>Data Mappings</p>
+                     </entry>
+                     <entry>
+                        <p>
+                           <xref href="https://helpx.adobe.com/content/dam/help/en/sign/Adobe_Sign_Best_Practices_SFDC.PDF"
+                                 format="html"
+                                 scope="external">
+                              <u>https://helpx.adobe.com/content/dam/help/en/sign/Adobe_Sign_Best_Practices_SFDC.PDF</u>
+                           </xref>
+                        </p>
+                     </entry>
+                  </row>
+               </tbody>
+            </tgroup>
+         </table>
+      </p>
+   </conbody>
+</concept>

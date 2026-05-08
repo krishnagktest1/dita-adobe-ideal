@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map xml:lang="en" rev="1.0">
+   <title>Configuring Don't Copy Opportunity Setting</title>
+   <topicref chunk="to-content" href="163938942.dita" xml:lang="en">
+      <topicref href="to_configure_the_admin_setting.dita" xml:lang="en">
+         <topicmeta>
+            <navtitle>To configure the Admin Setting</navtitle>
+         </topicmeta>
+      </topicref>
+      <topicref href="levels_of_priority.dita" xml:lang="en">
+         <topicmeta>
+            <navtitle>Levels of Priority</navtitle>
+         </topicmeta>
+      </topicref>
+      <topicref href="to_configure_the_custom_setting_for_profile_user.dita"
+                xml:lang="en">
+         <topicmeta>
+            <navtitle>To configure the Custom Setting for Profile/User</navtitle>
+         </topicmeta>
+      </topicref>
+      <topicref href="to_configure_the_custom_setting_for_default.dita" xml:lang="en">
+         <topicmeta>
+            <navtitle>To configure the Custom Setting for Default</navtitle>
+         </topicmeta>
+      </topicref>
+   </topicref>
+</map>

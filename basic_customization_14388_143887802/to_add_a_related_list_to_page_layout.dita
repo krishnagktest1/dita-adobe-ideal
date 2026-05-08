@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="BasicCustomization_Toaddarelatedlisttopagelayout" xml:lang="en">
+   <title>To add a related list to page layout</title>
+   <taskbody>
+      <steps>
+         <step>
+            <cmd>From the App Launcher, find and open the Conga CLM<uicontrol/>app.</cmd>
+         </step>
+         <step>
+            <cmd>Click the <uicontrol>Agreements</uicontrol> tab from the navigation bar. You can perform the same action on the Proposals tab in the Conga CPQ app as well.</cmd>
+            <info>
+               <note type="note">
+                  <p>
+                     <uicontrol>Note</uicontrol>
+                  </p>
+                  <p>Select the appropriate object. You can add a related list to objects like Contacts, Proposals, Opportunities, and more.</p>
+               </note>
+            </info>
+         </step>
+         <step>
+            <cmd>Select an agreement and click the <uicontrol>Edit Layout</uicontrol> link.</cmd>
+         </step>
+         <step>
+            <cmd>From the layout pane, click <uicontrol>Related Lists.</uicontrol>
+            </cmd>
+         </step>
+         <step>
+            <cmd>Drag and drop the appropriate related list to the appropriate location. It is recommended to have eSignatures, Document Versions, and Notes &amp; Attachments related lists in the page layout for agreement or quote/proposal.</cmd>
+         </step>
+         <step>
+            <cmd>Click <uicontrol>Save</uicontrol>.</cmd>
+         </step>
+      </steps>
+   </taskbody>
+</task>

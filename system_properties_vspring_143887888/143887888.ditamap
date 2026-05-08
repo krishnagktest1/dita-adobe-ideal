@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map xml:lang="en" rev="1.0">
+   <title>System Properties</title>
+   <topicref chunk="to-content" href="143887888.dita" xml:lang="en">
+      <topicref href="to_create_system_properties_record.dita" xml:lang="en">
+         <topicmeta>
+            <navtitle>To create system properties record</navtitle>
+         </topicmeta>
+      </topicref>
+   </topicref>
+</map>

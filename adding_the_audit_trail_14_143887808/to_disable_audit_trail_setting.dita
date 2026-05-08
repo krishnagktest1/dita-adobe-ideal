@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="AddingtheAuditTrailTodisableaudittrailsetting" xml:lang="en">
+   <title>To disable audit trail setting</title>
+   <taskbody>
+      <steps>
+         <step>
+            <cmd>Go to<menucascade>
+                  <uicontrol> Setup </uicontrol>
+                  <uicontrol> Develop </uicontrol>
+                  <uicontrol> Custom Settings</uicontrol>
+               </menucascade>.</cmd>
+         </step>
+         <step>
+            <cmd>Click <uicontrol>Manage</uicontrol> for <uicontrol>Adobe Sign Settings</uicontrol>.</cmd>
+         </step>
+         <step>
+            <cmd>Deselect <uicontrol>Add Audit PDF to Attachment List</uicontrol> checkbox.</cmd>
+         </step>
+         <step>
+            <cmd>Click <uicontrol>Save</uicontrol>.</cmd>
+         </step>
+      </steps>
+   </taskbody>
+</task>

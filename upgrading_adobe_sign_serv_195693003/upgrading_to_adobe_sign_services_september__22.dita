@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="id_UpgradingAdobeSignServicesvSeptember22_UpgradingtoAdobeSignServicesSeptember22"
+         xml:lang="en">
+   <title>Upgrading to Adobe Sign Services September '22</title>
+   <conbody>
+      <p>This section describes step-by-step instructions to upgrade from December '21 to September '22. </p>
+      <note type="note">
+         <p>If you are upgrading the Conga CLM Adobe Sign Integration package to the latest version, you must first upgrade the Conga Contract Lifecycle Management and Adobe Sign packages to the latest version. </p>
+      </note>
+   </conbody>
+</concept>

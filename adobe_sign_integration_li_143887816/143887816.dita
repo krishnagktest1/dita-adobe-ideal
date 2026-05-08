@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="d101aA" xml:lang="en">
+   <title>Adobe Sign Integration Life cycle</title>
+   <prolog>
+      <author>Gunjan Kabra</author>
+      <critdates>
+         <created date="Mar 09, 2021"/>
+      </critdates>
+      <metadata>
+         <prodinfo>
+            <prodname>Adobe Sign Services</prodname>
+         </prodinfo>
+      </metadata>
+   </prolog>
+   <conbody>
+      <p>A document can be sent for electronic signature from an agreement. Click the Send for eSignature button to go to the Attachment Selection page from where you can select the documents to be sent to the recipient. If you select multiple documents then you will be directed to the Order Attachments page, or, you will be directed to Adobe Sign Actions page. On the Order Attachments page, you can reorder the attachments and the final document contains more than one attachments as ordered by you. The final document is sent for signature. After the recipient signs the document, the user can retrieve the signed document via email. The eSignature Stage/Status field changes according to the activities. The signature stages/statuses are shown in the Adobe Sign Integration Life cycle. The activities that you perform are stored in the Activity History related list.</p>
+      <p>
+         <fig>
+            <image height="250"
+                   placement="break"
+                   href="../attachments/143887816/143887857.png"/>
+         </fig>
+      </p>
+   </conbody>
+</concept>

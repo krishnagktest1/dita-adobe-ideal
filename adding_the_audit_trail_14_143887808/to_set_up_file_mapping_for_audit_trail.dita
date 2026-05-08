@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="AddingtheAuditTrailTosetupfilemappingforaudittrail" xml:lang="en">
+   <title>To set up file mapping for audit trail</title>
+   <taskbody>
+      <steps>
+         <step>
+            <cmd>From the App Launcher, find and open the Conga CLM app. You can perform the same action in Conga CPQ app as well. </cmd>
+         </step>
+         <step>
+            <cmd>Click the<uicontrol> Data Mappings</uicontrol> tab from the navigation bar.</cmd>
+         </step>
+         <step>
+            <cmd>Click <uicontrol>New</uicontrol>.</cmd>
+         </step>
+         <step>
+            <cmd>Enter the <uicontrol>Data Mapping Name</uicontrol>. </cmd>
+         </step>
+         <step>
+            <cmd>Select <uicontrol>Default Data Mapping</uicontrol> check box.</cmd>
+         </step>
+         <step>
+            <cmd>Under the <uicontrol>Fields Mapping</uicontrol> section, click <uicontrol>Add Mapping</uicontrol>.</cmd>
+         </step>
+         <step>
+            <cmd>Click <uicontrol>Selected Object</uicontrol> link and select <uicontrol>Agreement</uicontrol> from the picklist menu.</cmd>
+         </step>
+         <step>
+            <cmd>Click <uicontrol>Select</uicontrol>.</cmd>
+         </step>
+         <step>
+            <cmd>Under the File Mapping section, click <uicontrol>Add Mapping</uicontrol>.</cmd>
+         </step>
+         <step>
+            <cmd>From <uicontrol>Which File to Add?</uicontrol> picklist menu, select <uicontrol>Audit Trail</uicontrol>.</cmd>
+         </step>
+         <step>
+            <cmd>Click <uicontrol>Save</uicontrol>.</cmd>
+         </step>
+      </steps>
+      <postreq>
+         <p>For more information on sending a document for eSignature, refer <i>Sending for eSignature </i>topic in <i>Adobe Sign Services on Salesforce User Guide</i>.</p>
+      </postreq>
+   </taskbody>
+</task>

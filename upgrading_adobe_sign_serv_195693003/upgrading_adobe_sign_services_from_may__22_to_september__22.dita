@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="id_UpgradingAdobeSignServicesvSeptember22_UpgradingAdobeSignServicesfromMay22toSeptember22"
+      xml:lang="en">
+   <title>Upgrading Adobe Sign Services from May '22 to September '22</title>
+   <taskbody>
+      <steps>
+         <step>
+            <cmd>Go to <uicontrol>Setup</uicontrol> &gt; <uicontrol>Installed Packages</uicontrol> and ensure that your current Salesforce org has the following May '22 packages installed. Also, ensure that you have the following packages and dependent packages to upgrade to September '22. These packages are required to utilize the new features and enhancements of September '22.</cmd>
+            <info>
+               <p>
+                  <table>
+                     <tgroup cols="3">
+                        <colspec colname="col1"/>
+                        <colspec colname="col2"/>
+                        <colspec colname="col3"/>
+                        <thead>
+                           <row>
+                              <entry>
+                                 <p>Product</p>
+                              </entry>
+                              <entry>
+                                 <p>May '22</p>
+                                 <p>Upgrade Version (Name | Number)</p>
+                              </entry>
+                              <entry>
+                                 <p>September '22</p>
+                                 <p>Upgrade Version (Name | Number)</p>
+                              </entry>
+                           </row>
+                        </thead>
+                        <tbody>
+                           <row>
+                              <entry>
+                                 <p>Conga Base Library</p>
+                              </entry>
+                              <entry>
+                                 <p>3.1.235 | 3.235</p>
+                              </entry>
+                              <entry>
+                                 <p>3.1.238 | 3.238</p>
+                              </entry>
+                           </row>
+                           <row>
+                              <entry>
+                                 <p>Conga Contract Lifecycle Management</p>
+                              </entry>
+                              <entry>
+                                 <p>13.1.683 | 13.683</p>
+                              </entry>
+                              <entry>
+                                 <p>13.1.683 | 13.683</p>
+                              </entry>
+                           </row>
+                           <row>
+                              <entry>
+                                 <p>Conga Quote Management </p>
+                              </entry>
+                              <entry>
+                                 <p>11.0.0242 | 11.242</p>
+                              </entry>
+                              <entry>
+                                 <p>11.0.0242 | 11.242</p>
+                              </entry>
+                           </row>
+                           <row>
+                              <entry>
+                                 <p>Adobe Sign</p>
+                              </entry>
+                              <entry>
+                                 <p>24.2</p>
+                              </entry>
+                              <entry>
+                                 <p>24.2</p>
+                              </entry>
+                           </row>
+                           <row>
+                              <entry>
+                                 <p>Conga CLM EchoSign Integration <uicontrol/>
+                                 </p>
+                              </entry>
+                              <entry>
+                                 <p>10.1.73 | 10.73</p>
+                              </entry>
+                              <entry>
+                                 <p>10.1.73 | 10.73</p>
+                              </entry>
+                           </row>
+                           <row>
+                              <entry>
+                                 <p>Conga Quote EchoSign Integration</p>
+                              </entry>
+                              <entry>
+                                 <p>2.0.0014 | 2.14</p>
+                              </entry>
+                              <entry>
+                                 <p>2.0.0014 | 2.14</p>
+                              </entry>
+                           </row>
+                        </tbody>
+                     </tgroup>
+                  </table>
+               </p>
+            </info>
+         </step>
+         <step>
+            <cmd>Perform the upgrade. The upgrade procedure is the same as the installation procedure. For detailed information on installing Adobe Sign Services managed packages, see <xref href="../installing_adobe_sign_pac_143887799/143887799.dita"
+                     format="dita">Installing Adobe Sign Services Packages</xref>.</cmd>
+         </step>
+         <step>
+            <cmd>After the upgrade is complete, perform the <xref href="../post_installation_configu_143887800/143887800.dita"
+                     format="dita">Post-Install Configuration</xref> tasks.</cmd>
+         </step>
+      </steps>
+      <postreq>
+         <p>Upgrading Adobe Sign Services from December '21 to September'22</p>
+         <ol>
+            <li>
+               <p>Go to <uicontrol>Setup</uicontrol> &gt; <uicontrol>Installed Packages</uicontrol> and ensure that your current Salesforce org has the following December '21 packages installed. Also, ensure that you have the following packages and dependent packages to upgrade to September'22. These packages are required to utilize the new features and enhancements of September'22.</p>
+               <p>
+                  <table>
+                     <tgroup cols="3">
+                        <colspec colname="col1"/>
+                        <colspec colname="col2"/>
+                        <colspec colname="col3"/>
+                        <thead>
+                           <row>
+                              <entry>
+                                 <p>Product</p>
+                              </entry>
+                              <entry>
+                                 <p>December '21</p>
+                                 <p>Upgrade Version (Name | Number)</p>
+                              </entry>
+                              <entry>
+                                 <p>September '22</p>
+                                 <p>Upgrade Version (Name | Number)</p>
+                              </entry>
+                           </row>
+                        </thead>
+                        <tbody>
+                           <row>
+                              <entry>
+                                 <p>Conga Base Library</p>
+                              </entry>
+                              <entry>
+                                 <p>2.2.223 | 2.223</p>
+                              </entry>
+                              <entry>
+                                 <p>3.1.238 | 3.238</p>
+                              </entry>
+                           </row>
+                           <row>
+                              <entry>
+                                 <p>Conga Contract Lifecycle Management</p>
+                              </entry>
+                              <entry>
+                                 <p>12.2.0654 | 12.654</p>
+                              </entry>
+                              <entry>
+                                 <p>13.1.683 | 13.683</p>
+                              </entry>
+                           </row>
+                           <row>
+                              <entry>
+                                 <p>Conga Quote Management </p>
+                              </entry>
+                              <entry>
+                                 <p>11.0.0242 | 11.242</p>
+                              </entry>
+                              <entry>
+                                 <p>11.0.0242 | 11.242</p>
+                              </entry>
+                           </row>
+                           <row>
+                              <entry>
+                                 <p>Adobe Sign</p>
+                              </entry>
+                              <entry>
+                                 <p>23.14</p>
+                              </entry>
+                              <entry>
+                                 <p>24.2</p>
+                              </entry>
+                           </row>
+                           <row>
+                              <entry>
+                                 <p>Conga CLM EchoSign Integration <uicontrol/>
+                                 </p>
+                              </entry>
+                              <entry>
+                                 <p>9.2.69 | 9.69</p>
+                              </entry>
+                              <entry>
+                                 <p>10.1.73 | 10.73</p>
+                              </entry>
+                           </row>
+                           <row>
+                              <entry>
+                                 <p>Conga Quote EchoSign Integration</p>
+                              </entry>
+                              <entry>
+                                 <p>2.0.0014 | 2.14</p>
+                              </entry>
+                              <entry>
+                                 <p>2.0.0014 | 2.14</p>
+                              </entry>
+                           </row>
+                        </tbody>
+                     </tgroup>
+                  </table>
+               </p>
+            </li>
+            <li>Perform the upgrade. The upgrade procedure is the same as the installation procedure. For detailed information on installing Adobe Sign Services managed packages, see <xref href="../installing_adobe_sign_pac_143887799/143887799.dita"
+                     format="dita">Installing Adobe Sign Services Packages</xref>.</li>
+            <li>After the upgrade is complete, perform the <xref href="../post_installation_configu_143887800/143887800.dita"
+                     format="dita">Post-Install Configuration</xref> tasks.</li>
+         </ol>
+      </postreq>
+   </taskbody>
+</task>

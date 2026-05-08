@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="d9aA" xml:lang="en">
+   <title>Adobe Sign Services Features by Release</title>
+   <prolog>
+      <author>Joseph Quick</author>
+      <critdates>
+         <created date="Nov 22, 2021"/>
+      </critdates>
+      <metadata>
+         <prodinfo>
+            <prodname>Adobe Sign Services</prodname>
+         </prodinfo>
+      </metadata>
+   </prolog>
+   <conbody>
+      <p>Review the latest Adobe Sign Services Features by Release document.</p>
+   </conbody>
+   <related-links>
+      <linklist>
+         <link href="../features_by_release_vwint_169280994/169280994.dita"/>
+      </linklist>
+   </related-links>
+</concept>

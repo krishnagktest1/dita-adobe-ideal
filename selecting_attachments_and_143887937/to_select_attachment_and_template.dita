@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="id_SelectingAttachmentsandTemplatesvSummer21_Toselectattachmentandtemplate"
+      xml:lang="en">
+   <title>To select attachment and template</title>
+   <taskbody>
+      <steps>
+         <step>
+            <cmd>Click <uicontrol>Send For Adobe Sign</uicontrol>.  </cmd>
+         </step>
+         <step>
+            <cmd>Select the <uicontrol>Show attachments from parent agreement</uicontrol> checkbox to display the documents, added in Notes &amp; Attachments related list, in the Select Attachments section. -or-</cmd>
+            <info>
+               <p>Select the <uicontrol>Show attachments from sibling agreements</uicontrol> checkbox to display the documents, added in Notes &amp; Attachments related list, in the Select Attachments section.  -or-</p>
+               <p>Select the <uicontrol>Show attachments from child agreements</uicontrol> checkbox to display the documents, added in Notes &amp; Attachments related list, in the Select Attachments section. </p>
+               <note type="note">
+                  <p>
+                     <uicontrol>Note</uicontrol>
+                  </p>
+                  <p>The visibility of Show attachments from parent agreements and Show attachments from sibling agreements depends on the <uicontrol>Hide Related Agreement Selection</uicontrol> custom setting. For more information on custom settings, refer to <xref href="../system_properties_vspring_143887888/143887888.dita"
+                           format="dita">System Properties</xref>.</p>
+               </note>
+               <p>
+                  <fig>
+                     <image placement="break"
+                            width="750"
+                            href="../attachments/143887937/143887928.png"/>
+                  </fig>
+               </p>
+            </info>
+         </step>
+         <step>
+            <cmd>Under the <uicontrol>Select Attachments</uicontrol> section, select the attachments that you want to send for eSignature. You can select multiple attachments. </cmd>
+         </step>
+         <step>
+            <cmd>Under the <uicontrol>Select Template</uicontrol> section, select a template that you want to use to send your document for eSignature.</cmd>
+         </step>
+         <step>
+            <cmd>Click <uicontrol>Next</uicontrol>.</cmd>
+            <info>
+               <note type="note">
+                  <p>Prior to Conga CLM Adobe Sign Integration 9.64, you are redirected to the <uicontrol>Order Attachments</uicontrol> page after you click Next. The reordering of attachments is now available out of the box by Adobe. </p>
+               </note>
+            </info>
+         </step>
+         <step>
+            <cmd>You are redirected to the Adobe Sign Actions page. If you have selected multiple attachments, you are able to reorder them under the Files section of the page by dragging and dropping them into the desired order.</cmd>
+         </step>
+      </steps>
+      <postreq>
+         <p>You have selected the attachment(s) and template. Now you can perform Adobe Sign Actions.</p>
+         <note type="note">
+            <p>
+               <uicontrol>Sending Documents with Related Agreements</uicontrol>
+            </p>
+            <p>Adobe Sign Services enables you to select attachments from the related/sibling/parent/child agreements as well. This feature is controlled by the <uicontrol>Hide Related Agreement Selection</uicontrol> custom setting in Apttus-Adobe eSignature Properties. To ensure that the signed documents are returned back to the respective related/sibling/parent/child agreement records, you must add the <uicontrol>Attachment Trigger</uicontrol> custom code in your Salesforce org.</p>
+            <p>The table below represents the scenarios and behavior of various custom settings. The following custom settings might affect your system, collectively. </p>
+            <p>
+               <table>
+                  <tgroup cols="4">
+                     <colspec colname="col1"/>
+                     <colspec colname="col2"/>
+                     <colspec colname="col3"/>
+                     <colspec colname="col4"/>
+                     <thead>
+                        <row>
+                           <entry>
+                              <p>Hide Related Agreement Selection checked?</p>
+                           </entry>
+                           <entry>
+                              <p>Don't Copy Signed Documents checked?</p>
+                           </entry>
+                           <entry>
+                              <p>Update Related Agreements checked?</p>
+                           </entry>
+                           <entry>
+                              <p>Result</p>
+                           </entry>
+                        </row>
+                     </thead>
+                     <tbody>
+                        <row>
+                           <entry>
+                              <p>Yes</p>
+                           </entry>
+                           <entry>
+                              <p>Yes</p>
+                           </entry>
+                           <entry>
+                              <p>Yes</p>
+                           </entry>
+                           <entry>
+                              <p>The user will be able to select documents from the primary agreement only. After the document(s) are signed, the signed agreements are not copied to the Agreements record and the Agreement Status is updated only in primary agreement.</p>
+                           </entry>
+                        </row>
+                        <row>
+                           <entry>
+                              <p>Yes</p>
+                           </entry>
+                           <entry>
+                              <p>Yes</p>
+                           </entry>
+                           <entry>
+                              <p>No</p>
+                           </entry>
+                           <entry>
+                              <p>The user will be able to select documents from the primary agreement only. After the document(s) are signed, the signed agreements are not copied to the Agreements record and the Agreement Status is updated only in primary agreement. </p>
+                           </entry>
+                        </row>
+                        <row>
+                           <entry>
+                              <p>Yes</p>
+                           </entry>
+                           <entry>
+                              <p>No</p>
+                           </entry>
+                           <entry>
+                              <p>No</p>
+                           </entry>
+                           <entry>
+                              <p>The user will be able to select documents from the primary agreement only. After the document(s) are signed, the signed agreements are copied to the Agreements record and the Agreement Status is updated only in primary agreement. </p>
+                           </entry>
+                        </row>
+                        <row>
+                           <entry>
+                              <p>No</p>
+                           </entry>
+                           <entry>
+                              <p>Yes</p>
+                           </entry>
+                           <entry>
+                              <p>Yes</p>
+                           </entry>
+                           <entry>
+                              <p>The user will be able to select documents from both primary and related/parent/sibling/child agreements. After the document(s) are signed, the signed agreements are not copied to the Agreements record and the Agreement Status is updated in both primary and related/parent/sibling/child agreements.</p>
+                           </entry>
+                        </row>
+                        <row>
+                           <entry>
+                              <p>No</p>
+                           </entry>
+                           <entry>
+                              <p>Yes</p>
+                           </entry>
+                           <entry>
+                              <p>No</p>
+                           </entry>
+                           <entry>
+                              <p>The user will be able to select documents from both primary and related/parent/sibling/child agreements. After the document(s) are signed, the signed agreements are not copied to the Agreements record and the Agreement Status is updated only in primary agreement.</p>
+                           </entry>
+                        </row>
+                        <row>
+                           <entry>
+                              <p>No </p>
+                           </entry>
+                           <entry>
+                              <p>No</p>
+                           </entry>
+                           <entry>
+                              <p>Yes</p>
+                           </entry>
+                           <entry>
+                              <p>The user will be able to select documents from both primary and related/parent/sibling/child agreements. After the document(s) are signed, the signed agreements are copied to the Agreements record and the Agreement Status is updated in both primary and related/parent/sibling/child agreements.</p>
+                           </entry>
+                        </row>
+                        <row>
+                           <entry>
+                              <p>Yes</p>
+                           </entry>
+                           <entry>
+                              <p>No</p>
+                           </entry>
+                           <entry>
+                              <p>Yes</p>
+                           </entry>
+                           <entry>
+                              <p>The user will be able to select documents from the primary agreement only. After the document(s) are signed, the signed agreements are copied to the Agreements record and the Agreement Status is updated only in primary agreement.</p>
+                           </entry>
+                        </row>
+                        <row>
+                           <entry>
+                              <p>No</p>
+                           </entry>
+                           <entry>
+                              <p>No</p>
+                           </entry>
+                           <entry>
+                              <p>No</p>
+                           </entry>
+                           <entry>
+                              <p>The user will be able to select documents from both primary and related/parent/sibling/child agreements. After the document(s) are signed, the signed agreements are copied to the Agreements record and the Agreement Status is updated only in primary agreement.</p>
+                           </entry>
+                        </row>
+                     </tbody>
+                  </tgroup>
+               </table>
+            </p>
+            <p>
+               <uicontrol>Contact Support for the custom configuration and the steps to implement the custom configuration in your Salesforce org.</uicontrol>
+            </p>
+         </note>
+      </postreq>
+   </taskbody>
+</task>

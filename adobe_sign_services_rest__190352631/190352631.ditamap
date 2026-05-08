@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map xml:lang="en" rev="1.0">
+   <title>Adobe Sign Services REST API</title>
+   <topicref chunk="to-content" href="190352631.dita" xml:lang="en">
+      <topicref href="basics.dita" xml:lang="en">
+         <topicmeta>
+            <navtitle>Basics</navtitle>
+         </topicmeta>
+      </topicref>
+      <topicref href="endpoint.dita" xml:lang="en">
+         <topicmeta>
+            <navtitle>Endpoint</navtitle>
+         </topicmeta>
+      </topicref>
+      <topicref href="versions.dita" xml:lang="en">
+         <topicmeta>
+            <navtitle>Versions</navtitle>
+         </topicmeta>
+      </topicref>
+      <topicref href="content_type.dita" xml:lang="en">
+         <topicmeta>
+            <navtitle>Content Type</navtitle>
+         </topicmeta>
+      </topicref>
+      <topicref href="includes.dita" xml:lang="en">
+         <topicmeta>
+            <navtitle>Includes</navtitle>
+         </topicmeta>
+      </topicref>
+      <topicref href="caching.dita" xml:lang="en">
+         <topicmeta>
+            <navtitle>Caching</navtitle>
+         </topicmeta>
+      </topicref>
+      <topicref href="errors.dita" xml:lang="en">
+         <topicmeta>
+            <navtitle>Errors</navtitle>
+         </topicmeta>
+      </topicref>
+   </topicref>
+</map>

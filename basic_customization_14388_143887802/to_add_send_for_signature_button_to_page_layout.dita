@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="BasicCustomization_ToaddSendforSignaturebuttontopagelayout"
+      xml:lang="en">
+   <title>To add Send for Signature button to page layout</title>
+   <taskbody>
+      <steps>
+         <step>
+            <cmd>From the App Launcher, find and open the Conga CLM<uicontrol/>app. You can perform the same action in Conga CPQ app as well. </cmd>
+         </step>
+         <step>
+            <cmd>Click the Adobe Sign<uicontrol> Admin</uicontrol> tab from the navigation bar. </cmd>
+         </step>
+         <step>
+            <cmd>Click <uicontrol>Send for Signature Components</uicontrol>.</cmd>
+         </step>
+         <step>
+            <cmd>Click <uicontrol>Add to Account</uicontrol>.</cmd>
+            <info>
+               <note type="note">
+                  <p>Note</p>
+                  <p>Page Layout customizations can be applied to Contacts, Contracts, Opportunities, and Leads or any custom object as well. Select the appropriate option.</p>
+               </note>
+            </info>
+         </step>
+         <step>
+            <cmd>Click <uicontrol>Page Layouts</uicontrol>.</cmd>
+         </step>
+         <step>
+            <cmd>Click <uicontrol>Edit</uicontrol> next to the Account Layout you want to customize.</cmd>
+         </step>
+         <step>
+            <cmd>Click <uicontrol>Buttons</uicontrol> on the layout editor.</cmd>
+         </step>
+         <step>
+            <cmd>Drag and drop <uicontrol>Send for Signature</uicontrol> to the <uicontrol>Custom Buttons</uicontrol> section on the page layout below.
+               </cmd>
+            <info>
+               <fig>
+                  <image height="250"
+                         placement="break"
+                         href="../attachments/143887802/143887828.png"/>
+               </fig>
+            </info>
+         </step>
+         <step>
+            <cmd>Click <uicontrol>Save</uicontrol>.</cmd>
+         </step>
+      </steps>
+   </taskbody>
+</task>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map xml:lang="en" rev="1.0">
+   <title>Getting Started</title>
+   <topicref chunk="to-content" href="143887814.dita" xml:lang="en">
+      <topicref href="logging_into_adobe_sign_services.dita" xml:lang="en">
+         <topicmeta>
+            <navtitle>Logging into Adobe Sign Services</navtitle>
+         </topicmeta>
+      </topicref>
+      <topicref href="prerequisites.dita" xml:lang="en">
+         <topicmeta>
+            <navtitle>Prerequisites</navtitle>
+         </topicmeta>
+      </topicref>
+      <topicref href="to_log_in_to_adobe_sign_services.dita" xml:lang="en">
+         <topicmeta>
+            <navtitle>To log in to Adobe Sign Services</navtitle>
+         </topicmeta>
+      </topicref>
+      <topicref href="proposals_and_agreements.dita" xml:lang="en">
+         <topicmeta>
+            <navtitle>Proposals and Agreements</navtitle>
+         </topicmeta>
+      </topicref>
+   </topicref>
+</map>

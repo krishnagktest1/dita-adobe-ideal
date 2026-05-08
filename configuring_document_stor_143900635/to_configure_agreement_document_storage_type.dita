@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="id_ConfiguringDocumentStorageTypevSummer21_Toconfigureagreementdocumentstoragetype"
+      xml:lang="en">
+   <title>To configure agreement document storage type</title>
+   <taskbody>
+      <steps>
+         <step>
+            <cmd>Go to <menucascade>
+                  <uicontrol>Setup </uicontrol>
+                  <uicontrol> Custom Code </uicontrol>
+                  <uicontrol> Custom Settings</uicontrol>
+               </menucascade> and click <uicontrol>Manage</uicontrol> for <uicontrol>Adobe Sign Settings</uicontrol>.</cmd>
+         </step>
+         <step>
+            <cmd>Click <uicontrol>Edit</uicontrol>.</cmd>
+         </step>
+         <step>
+            <cmd>Enter the value for <uicontrol>Agreement Document Storage Type</uicontrol>.</cmd>
+         </step>
+         <step>
+            <cmd>Click <uicontrol>Save</uicontrol>.</cmd>
+         </step>
+      </steps>
+   </taskbody>
+</task>

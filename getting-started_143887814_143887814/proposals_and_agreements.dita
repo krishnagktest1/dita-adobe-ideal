@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="GettingStarted_ProposalsandAgreements" xml:lang="en">
+   <title>Proposals and Agreements</title>
+   <conbody>
+      <p>The Adobe Sign Services works with both Conga CPQ and Conga CLM. The connector works in the same way for both of the products and as a result, this guide is generic in order to allow users of both products to use it. </p>
+   </conbody>
+</concept>

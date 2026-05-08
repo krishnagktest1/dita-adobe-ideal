@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="d13aA" xml:lang="en">
+   <title>Adobe Sign Services for Administrators</title>
+   <prolog>
+      <author>Gunjan Kabra</author>
+      <critdates>
+         <created date="Oct 17, 2022"/>
+      </critdates>
+      <metadata>
+         <prodinfo>
+            <prodname>Adobe Sign Services</prodname>
+         </prodinfo>
+      </metadata>
+   </prolog>
+   <conbody>
+      <p>With the Adobe Sign Services Administrator Guide, you can find out how Adobe Sign Adapter works and how to manage your organization's and your customers' eSignature workflows. </p>
+      <p>
+         <table>
+            <tgroup cols="2">
+               <colspec colname="col1"/>
+               <colspec colname="col2"/>
+               <thead>
+                  <row>
+                     <entry>
+                        <p>Topic</p>
+                     </entry>
+                     <entry>
+                        <p>Description</p>
+                     </entry>
+                  </row>
+               </thead>
+               <tbody>
+                  <row>
+                     <entry>
+                        <p>What's Covered</p>
+                     </entry>
+                     <entry>
+                        <p>Adobe Sign Services Administrator Guide is designed to provide administrators with information on configuring and setting up Adobe Sign.</p>
+                     </entry>
+                  </row>
+                  <row>
+                     <entry>
+                        <p>Primary Audience</p>
+                     </entry>
+                     <entry>
+                        <p>Contract Manager, Adobe Sign Administrator</p>
+                     </entry>
+                  </row>
+                  <row>
+                     <entry>
+                        <p>IT Environment</p>
+                     </entry>
+                     <entry>
+                        <p>Refer to the latest <xref href="https://documentation.conga.com/display/ESIGN/.Spring+%2721+Release+Notes+vSpring-21"
+                                 format="html"
+                                 scope="external">
+                              <u>Release Notes</u>
+                           </xref> for information on System Requirements and Supported Platforms.</p>
+                     </entry>
+                  </row>
+                  <row>
+                     <entry>
+                        <p>Updates</p>
+                     </entry>
+                     <entry>
+                        <p>For a comprehensive list of updates to this guide for each release, refer to <xref href="https://documentation.conga.com/esign/latest/what-s-new-in-adobe-sign-services-documentation-152574977.html"
+                                 format="html"
+                                 scope="external">
+                              <u>What's New in Adobe Sign Services Documentation</u>
+                           </xref>.</p>
+                     </entry>
+                  </row>
+                  <row>
+                     <entry>
+                        <p>Other Resources</p>
+                     </entry>
+                     <entry>
+                        <p>
+                           <ul>
+                              <li>
+                                 <i>Conga CLM User Guide</i>: Refer to this guide to set-up the entire contract management process.</li>
+                              <li>
+                                 <i>Adobe Sign Services User Guide</i>: Refer to this guide to set-up the entire Adobe Sign process.</li>
+                              <li>
+                                 <i>X-Author for Contracts User Guide</i>: Refer to this guide for detailed instructions on setting up templates and editing agreement documents.</li>
+                           </ul>
+                        </p>
+                     </entry>
+                  </row>
+               </tbody>
+            </tgroup>
+         </table>
+      </p>
+      <p>Select one of the following topics for more information:</p>
+   </conbody>
+   <related-links>
+      <linklist>
+         <link href="../setting_up_adobe_sign_ser_143887798/143887798.dita"/>
+         <link href="../creating_agreement_templa_143887894/143887894.dita"/>
+         <link href="../adding_the_audit_trail_14_143887808/143887808.dita"/>
+         <link href="../configuring_mappings_1438_143887809/143887809.dita"/>
+         <link href="../faqs_143887810/143887810.dita"/>
+      </linklist>
+   </related-links>
+</concept>

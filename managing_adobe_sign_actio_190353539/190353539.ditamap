@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map xml:lang="en" rev="1.0">
+   <title>Managing Adobe Sign Actions</title>
+   <topicref chunk="to-content" href="190353539.dita" xml:lang="en">
+      <topicref href="to_manage_adobe_sign_actions.dita" xml:lang="en">
+         <topicmeta>
+            <navtitle>To manage Adobe Sign actions</navtitle>
+         </topicmeta>
+      </topicref>
+   </topicref>
+</map>

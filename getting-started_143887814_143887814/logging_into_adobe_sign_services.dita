@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="GettingStarted_LoggingintoAdobeSignServices" xml:lang="en">
+   <title>Logging into Adobe Sign Services</title>
+   <conbody>
+      <p>Log in to your Salesforce org to access Adobe Sign connector. </p>
+      <note type="note">
+         <p>
+            <b>Note</b>
+         </p>
+         <p>Do not use Back button on the browser when using the Adobe Sign Services.</p>
+      </note>
+   </conbody>
+</concept>

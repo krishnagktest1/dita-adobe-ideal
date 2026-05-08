@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="d138aA" xml:lang="en">
+   <title>Setting Up Adobe Sign Services</title>
+   <prolog>
+      <author>Gunjan Kabra</author>
+      <critdates>
+         <created date="Mar 09, 2021"/>
+      </critdates>
+      <metadata>
+         <prodinfo>
+            <prodname>Adobe Sign Services</prodname>
+         </prodinfo>
+      </metadata>
+   </prolog>
+   <conbody>
+      <ul>
+         <li>
+            <b>
+               <xref href="../installing_adobe_sign_pac_143887799/143887799.dita"
+                     format="dita">Adobe Sign Integration Packages Required</xref>
+            </b>
+            <p>The required packages to run Conga Adobe Sign Integration.</p>
+         </li>
+         <li>
+            <b>
+               <xref href="../post_installation_configu_143887800/143887800.dita"
+                     format="dita">Post-Installation Configuration</xref>
+            </b>
+            <p>After you have installed the packages and ensured that the correct users have access to the functionality, you should configure the options that are generally set once and then left alone.</p>
+         </li>
+         <li>
+            <b>
+               <xref href="../upgrading_adobe_sign_serv_195693003/195693003.dita"
+                     format="dita">Upgrading Adobe Sign Services</xref>
+            </b>
+            <p>The steps required to upgrade Adobe Sign Services.</p>
+         </li>
+      </ul>
+   </conbody>
+</concept>

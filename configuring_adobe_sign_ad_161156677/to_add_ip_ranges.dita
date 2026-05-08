@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="id_ConfiguringAdobeSignAdminSettingsvDecember21_ToaddIPranges"
+      xml:lang="en">
+   <title>To add IP ranges</title>
+   <taskbody>
+      <steps>
+         <step>
+            <cmd>Go to <menucascade>
+                  <uicontrol>Salesforce Setup </uicontrol>
+                  <uicontrol> Security Controls </uicontrol>
+                  <uicontrol> Network Access. </uicontrol>
+               </menucascade>
+            </cmd>
+         </step>
+         <step>
+            <cmd>Click <uicontrol>New.</uicontrol> Enter the IP address in the Start and End IP address fields.
+</cmd>
+            <info>
+               <p>
+                  <i>For the list of suggested IP ranges, see the following Adobe Sign <xref href="https://helpx.adobe.com/sign/system-requirements.html"
+                           format="html"
+                           scope="external">
+                        <u>support article</u>
+                     </xref> with their recommendations</i>.</p>
+            </info>
+         </step>
+         <step>
+            <cmd>Enter the IP range and click <uicontrol>Save</uicontrol>. </cmd>
+         </step>
+      </steps>
+   </taskbody>
+</task>

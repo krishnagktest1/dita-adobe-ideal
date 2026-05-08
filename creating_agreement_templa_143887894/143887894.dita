@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="d45aA" xml:lang="en">
+   <title>Creating Agreement Templates</title>
+   <prolog>
+      <author>Gunjan Kabra</author>
+      <critdates>
+         <created date="Mar 09, 2021"/>
+      </critdates>
+      <metadata>
+         <prodinfo>
+            <prodname>Adobe Sign Services</prodname>
+         </prodinfo>
+      </metadata>
+   </prolog>
+   <conbody>
+      <p>
+         <b>Agreement Templates</b> provide an efficient way of setting up the default values and settings for your agreements. Agreement Templates include predefining agreement fields like Agreement Name, Message, Signature Type, Language, various Agreement Options, various Agreement Security options, and Mapping Options. You can preset the recipient details, file attachments, expiration date, days until expiration, reminders as well.</p>
+   </conbody>
+</concept>

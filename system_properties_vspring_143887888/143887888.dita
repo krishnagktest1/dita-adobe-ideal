@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="d69aA" xml:lang="en">
+   <title>System Properties</title>
+   <prolog>
+      <author>Gunjan Kabra</author>
+      <critdates>
+         <created date="Mar 09, 2021"/>
+      </critdates>
+      <metadata>
+         <prodinfo>
+            <prodname>Adobe Sign Services</prodname>
+         </prodinfo>
+      </metadata>
+   </prolog>
+   <conbody>
+      <p>You must create the System Properties record under the Apttus-Adobe eSignature Properties custom setting with the API Name <b>ApttusAdobeESignatureProperties__c.</b>
+      </p>
+      <note type="note">
+         <p>You need to configure the Apttus-Adobe eSignature Properties custom setting with Apttus_Echosign namespace when sending an agreement for eSignature. </p>
+         <p>You need to configure the Apttus-Adobe eSignature Properties custom setting with Apttus_QPESign namespace when sending a quote or proposal for eSignature.</p>
+      </note>
+   </conbody>
+</concept>

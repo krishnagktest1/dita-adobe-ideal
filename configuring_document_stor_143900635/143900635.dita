@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="d41aA" xml:lang="en">
+   <title>Configuring Document Storage Type</title>
+   <prolog>
+      <author>Joseph Quick</author>
+      <critdates>
+         <created date="Apr 02, 2021"/>
+      </critdates>
+      <metadata>
+         <prodinfo>
+            <prodname>Adobe Sign Services</prodname>
+         </prodinfo>
+      </metadata>
+   </prolog>
+   <conbody>
+      <p>With the Adobe Sign package version v23,  Adobe Sign has introduced Files as the new document storage type. You can configure the<b> Agreement Document Storage Type</b> custom setting in <b>Adobe Sign Settings</b> to define the document storage type. The supported document storage types are Files and Attachments. If you leave this custom setting blank, the system considers Attachments as the default value.</p>
+   </conbody>
+</concept>

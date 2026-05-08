@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map xml:lang="en" rev="1.0">
+   <title>About Adobe Sign Services</title>
+   <topicref chunk="to-content" href="195698385.dita" xml:lang="en">
+      <topicref href="key_terminology.dita" xml:lang="en">
+         <topicmeta>
+            <navtitle>Key Terminology</navtitle>
+         </topicmeta>
+      </topicref>
+   </topicref>
+</map>

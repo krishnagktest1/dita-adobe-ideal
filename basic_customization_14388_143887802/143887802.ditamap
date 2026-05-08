@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map xml:lang="en" rev="1.0">
+   <title>Basic Customization</title>
+   <topicref chunk="to-content" href="143887802.dita" xml:lang="en">
+      <topicref href="to_add_send_for_signature_button_to_page_layout.dita"
+                xml:lang="en">
+         <topicmeta>
+            <navtitle>To add Send for Signature button to page layout</navtitle>
+         </topicmeta>
+      </topicref>
+      <topicref href="to_add_a_related_list_to_page_layout.dita" xml:lang="en">
+         <topicmeta>
+            <navtitle>To add a related list to page layout</navtitle>
+         </topicmeta>
+      </topicref>
+   </topicref>
+</map>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="GettingStarted_TologintoAdobeSignServices" xml:lang="en">
+   <title>To log in to Adobe Sign Services</title>
+   <taskbody>
+      <steps>
+         <step>
+            <cmd>Go to <xref href="http://www.salesforce.com/" format="html" scope="external">
+                  <u>http://www.salesforce.com</u>
+               </xref>.</cmd>
+            <info>
+               <p>
+                  <uicontrol>Or</uicontrol>
+               </p>
+               <p>If your organization is using a sandbox or test environment to access Adobe Sign (for example, if you are doing user acceptance testing), go to <xref href="http://test.salesforce.com/" format="html" scope="external">
+                     <u>http://test.salesforce.com</u>
+                  </xref> instead.</p>
+            </info>
+         </step>
+         <step>
+            <cmd>In the toolbar at the top of the page, click <uicontrol>Login</uicontrol>. The login page opens.</cmd>
+         </step>
+         <step>
+            <cmd>Enter your <uicontrol>User Name</uicontrol> and <uicontrol>Password</uicontrol>, and click <uicontrol>Log in</uicontrol>.</cmd>
+         </step>
+      </steps>
+      <postreq>
+         <p>You are successfully logged into Adobe Sign Service. </p>
+      </postreq>
+   </taskbody>
+</task>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map xml:lang="en" rev="1.0">
+   <title>Adobe Sign Services for Administrators Map</title>
+   <topicref href="adobe_sign_services_for_a_195696054/195696054.dita"
+             format="dita"
+             xml:lang="en">
+      <topicmeta>
+         <navtitle>Adobe Sign Services for Administrators</navtitle>
+      </topicmeta>
+      <mapref href="143887798.ditamap" format="ditamap" xml:lang="en">
+         <topicmeta>
+            <navtitle>Setting Up Adobe Sign Services Map</navtitle>
+         </topicmeta>
+      </mapref>
+      <mapref href="creating_agreement_templa_143887894/143887894.ditamap"
+              format="ditamap"
+              xml:lang="en">
+         <topicmeta>
+            <navtitle>Creating Agreement Templates</navtitle>
+         </topicmeta>
+      </mapref>
+      <mapref href="adding_the_audit_trail_14_143887808/143887808.ditamap"
+              format="ditamap"
+              xml:lang="en">
+         <topicmeta>
+            <navtitle>Adding the Audit Trail</navtitle>
+         </topicmeta>
+      </mapref>
+      <topicref href="configuring_mappings_1438_143887809/143887809.dita"
+                format="dita"
+                xml:lang="en">
+         <topicmeta>
+            <navtitle>Configuring Mappings</navtitle>
+         </topicmeta>
+      </topicref>
+      <topicref href="faqs_143887810/143887810.dita" format="dita" xml:lang="en">
+         <topicmeta>
+            <navtitle>FAQs</navtitle>
+         </topicmeta>
+      </topicref>
+   </topicref>
+</map>

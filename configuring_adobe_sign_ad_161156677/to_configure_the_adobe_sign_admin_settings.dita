@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="id_ConfiguringAdobeSignAdminSettingsvDecember21_ToconfiguretheAdobeSignAdminSettings"
+      xml:lang="en">
+   <title>To configure the Adobe Sign Admin Settings</title>
+   <taskbody>
+      <steps>
+         <step>
+            <cmd>From the App Launcher, find and open the Conga CLM app. You can perform the same action in Conga CPQ app as well.</cmd>
+         </step>
+         <step>
+            <cmd>Click the <uicontrol>Adobe Sign Admin</uicontrol> tab from the navigation bar. </cmd>
+         </step>
+         <step>
+            <cmd>In the <uicontrol>Account Setting</uicontrol> section, click <uicontrol>Launch Setup Wizard</uicontrol>.</cmd>
+         </step>
+         <step>
+            <cmd>Under Step 1, click <uicontrol>Sign in to Adobe</uicontrol> and enter your Adobe provided login credentials to sign into your existing Adobe Account. If you need to create a new Adobe account, click <uicontrol>Sign up for a free trial</uicontrol> and follow the instruction on the page.</cmd>
+         </step>
+         <step>
+            <cmd>Click <uicontrol>Next</uicontrol>.</cmd>
+         </step>
+         <step>
+            <cmd>Under Step 2, choose whether or not to <uicontrol>Enable </uicontrol>or <uicontrol>Disable </uicontrol>the Adobe Sign Automatic Status Updates.</cmd>
+         </step>
+         <step>
+            <cmd>Click <uicontrol>Next</uicontrol>
+            </cmd>
+         </step>
+         <step>
+            <cmd>You will see that your setup is complete. </cmd>
+         </step>
+         <step>
+            <cmd>Click <uicontrol>Done</uicontrol>.</cmd>
+         </step>
+      </steps>
+   </taskbody>
+</task>
